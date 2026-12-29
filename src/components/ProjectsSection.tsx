@@ -4,13 +4,19 @@ import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";
 import { PROJECT_ITEMS, type ProjectItem } from "@/data/portfolio";
+import type { GitHubRepo } from "@/lib/github";
+import { GitHubReposGrid } from "@/components/GitHubReposGrid";
 import { SectionHeading } from "@/components/SectionHeading";
 
 type ProjectFilter = "All" | ProjectItem["category"];
 
 const FILTERS: ProjectFilter[] = ["All", "Deep Learning", "Machine Learning"];
 
-export function ProjectsSection() {
+interface ProjectsSectionProps {
+  githubRepos: GitHubRepo[];
+}
+
+export function ProjectsSection({ githubRepos }: ProjectsSectionProps) {
   const [selectedCategory, setSelectedCategory] = useState<ProjectFilter>("All");
 
   const filteredProjects =
@@ -28,13 +34,13 @@ export function ProjectsSection() {
           <SectionHeading
             eyebrow="Selected Work"
             title="Projects"
-            description="Applied deep learning assistants and machine learning notebooks built on real datasets."
+            description="Featured deep learning assistants, machine learning notebooks, and open-source repositories from GitHub."
             tone="dark"
           />
 
           <div
             role="tablist"
-            aria-label="Filter projects by category"
+            aria-label="Filter featured projects by category"
             className="inline-flex w-fit flex-wrap gap-1.5 rounded-xl border border-white/10 bg-navy-900 p-1.5"
           >
             {FILTERS.map((category) => {
@@ -103,7 +109,7 @@ export function ProjectsSection() {
                     href={project.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt-400 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt-400 rounded"
+                    className="inline-flex items-center gap-1.5 rounded text-sm font-semibold text-cobalt-400 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt-400"
                   >
                     {project.ctaLabel}
                     <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -113,6 +119,8 @@ export function ProjectsSection() {
             </article>
           ))}
         </div>
+
+        <GitHubReposGrid repos={githubRepos} />
       </div>
     </section>
   );

@@ -12,7 +12,8 @@ Live site: [https://yousefkoriem.github.io](https://yousefkoriem.github.io)
   - `Hero.tsx` — Hero intro, calls to action, social links, and Blue Fox emblem card
   - `EducationSection.tsx` — Academic background (DEPI & FCAI)
   - `ServicesSection.tsx` — Machine learning and data analysis services
-  - `ProjectsSection.tsx` — Filterable project showcase (`All`, `Deep Learning`, `Machine Learning`)
+  - `ProjectsSection.tsx` & `GitHubReposGrid.tsx` — Filterable featured projects plus public repositories synced automatically from `@yousefkoriem` on GitHub
+  - `src/lib/github.ts` — Build-time GitHub REST API fetcher with offline fallback
   - `SkillsSection.tsx` — Categorized technical stack and soft skills
   - `ContactSection.tsx` — Direct email, copy-to-clipboard button, and blog card
   - `Footer.tsx` — Footer with social links and back-to-top anchor

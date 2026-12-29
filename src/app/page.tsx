@@ -6,8 +6,11 @@ import { Navbar } from "@/components/Navbar";
 import { ProjectsSection } from "@/components/ProjectsSection";
 import { ServicesSection } from "@/components/ServicesSection";
 import { SkillsSection } from "@/components/SkillsSection";
+import { fetchGitHubRepositories } from "@/lib/github";
 
-export default function HomePage() {
+export default async function HomePage() {
+  const githubRepos = await fetchGitHubRepositories();
+
   return (
     <>
       <Navbar />
@@ -15,7 +18,7 @@ export default function HomePage() {
         <Hero />
         <EducationSection />
         <ServicesSection />
-        <ProjectsSection />
+        <ProjectsSection githubRepos={githubRepos} />
         <SkillsSection />
         <ContactSection />
       </main>
