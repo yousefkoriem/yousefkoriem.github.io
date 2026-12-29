@@ -1,19 +1,27 @@
 {
   "name": "yousefkoriem.github.io",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/yousefkoriem/yousefkoriem.github.io.git"
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
-  "author": "Yousef Koriem",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/yousefkoriem/yousefkoriem.github.io/issues"
-  },
-  "homepage": "https://github.com/yousefkoriem/yousefkoriem.github.io#readme"
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
 }
