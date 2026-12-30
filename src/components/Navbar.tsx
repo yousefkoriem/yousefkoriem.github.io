@@ -71,13 +71,13 @@ export function Navbar() {
           onClick={() => setMenuOpen(false)}
           className="group flex items-center gap-3 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt-400"
         >
-          <span className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/12 transition-colors group-hover:bg-white/14">
+          <span className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full bg-white/8 ring-1 ring-white/20 transition-colors group-hover:ring-cobalt-400/60">
             <Image
-              src={SITE_META.logo}
-              alt={`${SITE_META.name} logo`}
-              width={26}
-              height={26}
-              className="h-6 w-6 object-contain"
+              src={SITE_META.avatar}
+              alt={SITE_META.name}
+              width={36}
+              height={36}
+              className="h-full w-full rounded-full object-cover"
               priority
             />
           </span>

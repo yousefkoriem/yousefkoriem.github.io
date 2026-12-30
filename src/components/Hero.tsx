@@ -75,13 +75,13 @@ export function Hero() {
         <div className="lg:col-span-5">
           <div className="relative mx-auto max-w-md rounded-2xl border border-white/10 bg-navy-900/90 p-6 shadow-2xl shadow-black/40 sm:p-8">
             <div className="flex flex-col items-center text-center">
-              <div className="relative flex h-36 w-36 items-center justify-center rounded-2xl bg-navy-950/90 p-5 ring-1 ring-white/10 sm:h-44 sm:w-44">
+              <div className="relative h-36 w-36 overflow-hidden rounded-full bg-navy-950/90 ring-2 ring-cobalt-400/40 shadow-lg sm:h-44 sm:w-44">
                 <Image
-                  src={SITE_META.logo}
-                  alt="Yousef Koriem Blue Fox Emblem"
-                  width={150}
-                  height={150}
-                  className="h-full w-full object-contain drop-shadow-md"
+                  src={SITE_META.avatar}
+                  alt={SITE_META.name}
+                  width={176}
+                  height={176}
+                  className="h-full w-full rounded-full object-cover"
                   priority
                 />
               </div>

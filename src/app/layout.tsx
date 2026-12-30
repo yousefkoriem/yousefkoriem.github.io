@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: SITE_META.name, url: SITE_META.siteUrl }],
   icons: {
-    icon: SITE_META.logo,
-    shortcut: SITE_META.logo,
-    apple: SITE_META.logo,
+    icon: SITE_META.avatar,
+    shortcut: SITE_META.avatar,
+    apple: SITE_META.avatar,
   },
   openGraph: {
     title: `${SITE_META.name} — ${SITE_META.role}`,
@@ -42,6 +42,7 @@ export const metadata: Metadata = {
     url: SITE_META.siteUrl,
     siteName: SITE_META.name,
     type: "website",
+    images: [{ url: SITE_META.avatar, alt: SITE_META.name }],
   },
 };
 

@@ -7,6 +7,7 @@ import {
   ExternalLink,
   FolderGit2,
   GitFork,
+  Globe,
   Star,
 } from "lucide-react";
 import { useMemo, useState } from "react";
@@ -18,6 +19,16 @@ interface GitHubReposGridProps {
 }
 
 const INITIAL_VISIBLE_COUNT = 6;
+
+const GITHUB_PAGES_URLS: Record<string, string> = {
+  "Computer-Vision-Research":
+    "https://yousefkoriem.github.io/Computer-Vision-Research/",
+  "Machine-Learning-Project":
+    "https://yousefkoriem.github.io/Machine-Learning-Project/",
+  "AI4I-Predictive-Maintenance":
+    "https://yousefkoriem.github.io/AI4I-Predictive-Maintenance/",
+  "IEEE-AI-Chatbot": "https://yousefkoriem.github.io/IEEE-AI-Chatbot/",
+};
 
 const LANGUAGE_COLORS: Record<string, string> = {
   Python: "#3572A5",
@@ -221,7 +232,8 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
                     <ArrowUpRight className="h-3.5 w-3.5" />
                   </a>
 
-                  {repo.homepage ? (
+                  {repo.homepage &&
+                  repo.homepage !== GITHUB_PAGES_URLS[repo.name] ? (
                     <a
                       id={`repo-demo-${repo.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
                       href={repo.homepage}
@@ -229,10 +241,21 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-md bg-cobalt-600/20 px-2.5 py-1 text-xs font-semibold text-cobalt-300 transition-colors hover:bg-cobalt-600 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt-400"
                     >
-                      {repo.homepage.includes("AI4I-Predictive-Maintenance")
-                        ? "Project Site"
-                        : "Live Demo"}
+                      Live Demo
                       <ExternalLink className="h-3 w-3" />
+                    </a>
+                  ) : null}
+
+                  {GITHUB_PAGES_URLS[repo.name] ? (
+                    <a
+                      id={`repo-pages-${repo.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                      href={GITHUB_PAGES_URLS[repo.name]}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-md border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-semibold text-slate-200 transition-colors hover:border-cobalt-400/50 hover:bg-cobalt-600/20 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt-400"
+                    >
+                      <Globe className="h-3 w-3 text-cobalt-400" aria-hidden="true" />
+                      GitHub Pages
                     </a>
                   ) : null}
                 </div>

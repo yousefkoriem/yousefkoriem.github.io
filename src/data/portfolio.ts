@@ -38,6 +38,7 @@ export interface ProjectItem {
   imageAlt: string;
   href: string;
   ctaLabel: string;
+  pagesUrl?: string;
 }
 
 export interface SkillGroup {
@@ -53,7 +54,8 @@ export const SITE_META = {
     "CS undergraduate (GPA 3.68) focused on applied Machine Learning, Computer Vision, and RAG / Agentic AI systems — Head of AI @ IEEE BSU and 2× ECPC Finalist.",
   email: "yousefkoriem@live.com",
   blogUrl: "https://yousef-koriem.blogspot.com/",
-  logo: "/img/blue-fox-no-bg.png",
+  avatar: "https://avatars.githubusercontent.com/u/38859350?v=4",
+  logo: "https://avatars.githubusercontent.com/u/38859350?v=4",
   siteUrl: "https://yousefkoriem.github.io",
 } as const;
 
@@ -158,6 +160,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Test metrics and Pareto frontier comparing RetinaNet, YOLO11s, and RT-DETR-L",
     href: "https://computer-vision-research-g3-wed.streamlit.app/",
     ctaLabel: "Open Dashboard",
+    pagesUrl: "https://yousefkoriem.github.io/Computer-Vision-Research/",
   },
   {
     id: "paysim-fraud-detection",
@@ -170,6 +173,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Model metrics comparison across PaySim fraud detection experiments",
     href: "https://machine-learning-project-cs-t1.streamlit.app/",
     ctaLabel: "Open Live App",
+    pagesUrl: "https://yousefkoriem.github.io/Machine-Learning-Project/",
   },
   {
     id: "ai4i-predictive-maintenance",
@@ -182,6 +186,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "AI4I 2020 predictive maintenance held-out test evaluation curves",
     href: "https://github.com/yousefkoriem/AI4I-Predictive-Maintenance",
     ctaLabel: "View Project",
+    pagesUrl: "https://yousefkoriem.github.io/AI4I-Predictive-Maintenance/",
   },
   {
     id: "ieee-ai-chatbot",
@@ -194,6 +199,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Screenshot of the IEEE Beni Suef AI Chatbot interface",
     href: "https://github.com/yousefkoriem/IEEE-AI-Chatbot",
     ctaLabel: "View Repository",
+    pagesUrl: "https://yousefkoriem.github.io/IEEE-AI-Chatbot/",
   },
   {
     id: "zero-debris",

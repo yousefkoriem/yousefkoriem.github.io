@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Globe } from "lucide-react";
 import { useState } from "react";
 import { PROJECT_ITEMS, type ProjectItem } from "@/data/portfolio";
 import type { GitHubRepo } from "@/lib/github";
@@ -103,7 +103,7 @@ export function ProjectsSection({ githubRepos }: ProjectsSectionProps) {
                   </p>
                 </div>
 
-                <div className="mt-6 border-t border-white/10 pt-4">
+                <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
                   <a
                     id={`project-link-${project.id}`}
                     href={project.href}
@@ -114,6 +114,19 @@ export function ProjectsSection({ githubRepos }: ProjectsSectionProps) {
                     {project.ctaLabel}
                     <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
+
+                  {project.pagesUrl ? (
+                    <a
+                      id={`project-pages-${project.id}`}
+                      href={project.pagesUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-md border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-semibold text-slate-200 transition-colors hover:border-cobalt-400/50 hover:bg-cobalt-600/20 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt-400"
+                    >
+                      <Globe className="h-3.5 w-3.5 text-cobalt-400" aria-hidden="true" />
+                      GitHub Pages
+                    </a>
+                  ) : null}
                 </div>
               </div>
             </article>
