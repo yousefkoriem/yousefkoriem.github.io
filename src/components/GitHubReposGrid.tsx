@@ -229,7 +229,9 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-md bg-cobalt-600/20 px-2.5 py-1 text-xs font-semibold text-cobalt-300 transition-colors hover:bg-cobalt-600 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt-400"
                     >
-                      Live Demo
+                      {repo.homepage.includes("AI4I-Predictive-Maintenance")
+                        ? "Project Site"
+                        : "Live Demo"}
                       <ExternalLink className="h-3 w-3" />
                     </a>
                   ) : null}

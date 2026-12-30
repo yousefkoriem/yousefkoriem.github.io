@@ -48,30 +48,39 @@ const EXCLUDED_REPOS = new Set([
  */
 const REPO_DESCRIPTION_FALLBACKS: Record<string, string> = {
   "IEEE-AI-Chatbot":
-    "Chatbot for answering questions based on knowledge about the IEEE Beni Suef Student Branch.",
+    "Production RAG assistant for IEEE Beni Suef Student Branch powered by Gemini 2.5 Flash, LangChain, Pinecone, FastAPI, and Gradio.",
   "AI4I-Predictive-Maintenance":
-    "End-to-end PyTorch deep learning platform and Streamlit web app for industrial predictive maintenance on the UCI AI4I 2020 dataset.",
+    "End-to-end PyTorch industrial predictive maintenance (0.9801 ROC-AUC) with transfer-learning 5-mode failure diagnosis and Streamlit dashboard.",
   "Machine-Learning-Project":
-    "Applied machine learning project with notebooks, trained models, and an interactive Streamlit web app.",
+    "PaySim financial fraud detection (0.9986 PR-AUC) comparing 16 class-imbalance experiments with calibrated XGBoost, SHAP explainability, and Streamlit app.",
   "Computer-Vision-Research":
-    "Computer vision research on PPE monitoring paired with a Streamlit interactive inference application.",
+    "Head-level construction safety helmet detection on SHEL5K comparing RetinaNet-R50-FPN, YOLO11s, and RT-DETR-L with an IEEE paper and 6-page Streamlit dashboard.",
   "Genetic-Algorithm-Projects":
-    "Experiments and notebooks implementing genetic algorithms for optimization problems.",
+    "Evolutionary optimization comparing Genetic Algorithms against Lasso (feature selection) and RandomizedSearchCV (hyperparameter tuning) on Wisconsin Breast Cancer.",
   "Computer-Vision-Lab":
-    "Hands-on computer vision laboratory notebooks and experiments.",
-  "NN-Project1": "Neural network modeling and training experiments in Jupyter Notebook.",
-  "NN-Project2": "Neural network architecture and evaluation experiments in Jupyter Notebook.",
-  "NN-Project3": "Deep learning and neural network notebook experiments.",
+    "Computer vision laboratory notebooks covering CNN transfer learning and K-Means clustering.",
+  "NN-Project1":
+    "IMDB sentiment classification neural network built with TensorFlow/Keras (86.15% test accuracy, 0.8593 F1).",
+  "NN-Project2":
+    "Multi-class deep neural network architecture design, training, and evaluation study in TensorFlow/Keras.",
+  "NN-Project3":
+    "CIFAR-10 image classification CNN built with TensorFlow/Keras (81.02% test accuracy, 0.8070 F1).",
   ZeroDebris:
-    "Space debris simulation, analysis scripts, and web visualization project.",
+    "Egypt Observer-1 Earth observation & orbital debris simulation with Next.js/CesiumJS 3D mission control dashboard, Supabase backend, and C++ firmware.",
   "Image-Processing-Project":
-    "Python toolkit and notebooks implementing spatial smoothing, edge detection (Sobel, Prewitt, Laplace), and sharpening filters.",
+    "Python spatial filtering, edge detection (Sobel, Prewitt, Laplace), and noise removal toolkit with interactive GUI and Jupyter notebooks.",
   DEPI_R3_ML_Task:
-    "Machine learning classification task completed as part of the Digital Egypt Pioneers Initiative (DEPI).",
+    "Multi-class ship performance classification pipeline built for Microsoft's Digital Egypt Pioneers Initiative (DEPI).",
+  "CS251-Final-Project":
+    "C++ OpenGL/CMake table tennis physics & ball-bouncing simulation for Computer Graphics (CS251).",
   "Data-Structure-Header-Files":
-    "Reusable C++ header-file implementations of core data structures.",
-  "beyond-space": "Flutter/Dart space-themed mobile application.",
-  "linux-beginners": "Shell scripts and starter notes for getting started with Linux.",
+    "Reusable C++ templated LinkedList data structure header library (ordered, unordered, iterators, and utilities).",
+  "beyond-space":
+    "Cross-platform Flutter & Firebase astronomy and space exploration mobile app built for NASA Space Apps.",
+  "tasabuq-final":
+    "Responsive Arabic/English student portal website for FCAI Beni-Suef University (Tasabuq Web Dev Final Project).",
+  "linux-beginners":
+    "Starter Bash scripts, snap installers, and shell aliases for Linux beginners.",
 };
 
 /**

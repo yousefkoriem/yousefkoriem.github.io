@@ -108,10 +108,10 @@ export function Hero() {
               </div>
               <div className="rounded-xl bg-white/[0.03] p-3.5">
                 <dt className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
-                  Track
+                  Leadership
                 </dt>
                 <dd className="mt-1 text-sm font-semibold text-slate-100">
-                  DEPI &amp; Azure ML
+                  Head of AI · IEEE BSU
                 </dd>
               </div>
             </dl>
