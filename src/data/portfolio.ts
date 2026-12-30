@@ -51,7 +51,7 @@ export const SITE_META = {
   name: "Yousef Koriem",
   role: "Machine Learning Engineer",
   tagline:
-    "CS undergraduate (GPA 3.68) focused on applied Machine Learning, Computer Vision, and RAG / Agentic AI systems — Head of AI @ IEEE BSU and 2× ECPC Finalist.",
+    "CS undergraduate (GPA 3.68) focused on applied Machine Learning, Computer Vision, and RAG / Agentic AI systems — Founder & Chairman of IEEE CS/CIS BSU Chapter and 2× ECPC Finalist.",
   email: "yousefkoriem@live.com",
   blogUrl: "https://yousef-koriem.blogspot.com/",
   avatar: "https://avatars.githubusercontent.com/u/38859350?v=4",
@@ -115,6 +115,7 @@ export const EDUCATION_ITEMS: EducationItem[] = [
     icon: "university",
     highlights: [
       "GPA: 3.68 / 4.0 · Core coursework in ML, CV, Neural Networks & AI Agents",
+      "Founder & Chairman — IEEE CS/CIS BSU Chapter",
       "Head of AI Committee — IEEE Beni Suef Student Branch",
       "2× ECPC Finalist (2024 & 2025) · Technical Mentor @ ICPC BSU (50+ students)",
     ],

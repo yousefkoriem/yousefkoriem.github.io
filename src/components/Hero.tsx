@@ -111,7 +111,7 @@ export function Hero() {
                   Leadership
                 </dt>
                 <dd className="mt-1 text-sm font-semibold text-slate-100">
-                  Head of AI · IEEE BSU
+                  Founder &amp; Chair · IEEE CS/CIS BSU
                 </dd>
               </div>
             </dl>
