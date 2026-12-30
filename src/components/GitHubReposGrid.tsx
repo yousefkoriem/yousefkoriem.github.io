@@ -161,11 +161,18 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
             ? (LANGUAGE_COLORS[repo.language] ?? "#94A3B8")
             : null;
           const updatedLabel = formatMonthYear(repo.pushedAt);
+          const pagesUrl =
+            GITHUB_PAGES_URLS[repo.name] ??
+            (repo.homepage?.includes("yousefkoriem.github.io/")
+              ? repo.homepage
+              : undefined);
+          const cardHref = pagesUrl ?? repo.htmlUrl;
+          const repoSlug = repo.name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
           return (
             <article
               key={repo.id}
-              className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-navy-900/90 p-5 shadow-md shadow-black/20 transition-all duration-200 hover:-translate-y-0.5 hover:border-white/20 sm:p-6"
+              className="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-white/10 bg-navy-900/90 p-5 shadow-md shadow-black/20 transition-all duration-200 hover:-translate-y-0.5 hover:border-cobalt-400/40 sm:p-6"
             >
               <div>
                 <div className="flex items-start justify-between gap-3">
@@ -175,7 +182,15 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
                       aria-hidden="true"
                     />
                     <h4 className="truncate text-base font-bold tracking-tight text-white">
-                      {repo.name}
+                      <a
+                        id={`repo-card-${repoSlug}`}
+                        href={cardHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="transition-colors after:absolute after:inset-0 after:z-0 after:content-[''] group-hover:text-cobalt-300 focus:outline-none focus-visible:underline"
+                      >
+                        {repo.name}
+                      </a>
                     </h4>
                   </div>
 
@@ -219,9 +234,9 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
                   ) : null}
                 </div>
 
-                <div className="flex flex-wrap items-center gap-3">
+                <div className="relative z-10 flex flex-wrap items-center gap-3">
                   <a
-                    id={`repo-source-${repo.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                    id={`repo-source-${repoSlug}`}
                     href={repo.htmlUrl}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -235,7 +250,7 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
                   {repo.homepage &&
                   repo.homepage !== GITHUB_PAGES_URLS[repo.name] ? (
                     <a
-                      id={`repo-demo-${repo.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                      id={`repo-demo-${repoSlug}`}
                       href={repo.homepage}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -248,7 +263,7 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
 
                   {GITHUB_PAGES_URLS[repo.name] ? (
                     <a
-                      id={`repo-pages-${repo.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                      id={`repo-pages-${repoSlug}`}
                       href={GITHUB_PAGES_URLS[repo.name]}
                       target="_blank"
                       rel="noopener noreferrer"
