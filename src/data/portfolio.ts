@@ -213,6 +213,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Orbital trajectory analysis graph for Egypt Observer-1 ZeroDebris",
     href: "https://github.com/yousefkoriem/ZeroDebris",
     ctaLabel: "View Project",
+    pagesUrl: "https://yousefkoriem.github.io/ZeroDebris/",
   },
   {
     id: "cruise-ship-classifier",
@@ -225,6 +226,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Confusion matrix showing classification performance for the cruise ship dataset",
     href: "https://www.kaggle.com/code/yousefkoriem/depi-r3-lm-task/",
     ctaLabel: "View Notebook",
+    pagesUrl: "https://yousefkoriem.github.io/DEPI_R3_ML_Task/",
   },
 ];
 

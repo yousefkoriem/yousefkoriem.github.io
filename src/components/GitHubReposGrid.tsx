@@ -28,6 +28,21 @@ const GITHUB_PAGES_URLS: Record<string, string> = {
   "AI4I-Predictive-Maintenance":
     "https://yousefkoriem.github.io/AI4I-Predictive-Maintenance/",
   "IEEE-AI-Chatbot": "https://yousefkoriem.github.io/IEEE-AI-Chatbot/",
+  ZeroDebris: "https://yousefkoriem.github.io/ZeroDebris/",
+  "Genetic-Algorithm-Projects":
+    "https://yousefkoriem.github.io/Genetic-Algorithm-Projects/",
+  "Image-Processing-Project":
+    "https://yousefkoriem.github.io/Image-Processing-Project/",
+  "NN-Project1": "https://yousefkoriem.github.io/NN-Project1/",
+  "NN-Project2": "https://yousefkoriem.github.io/NN-Project2/",
+  "NN-Project3": "https://yousefkoriem.github.io/NN-Project3/",
+  "Computer-Vision-Lab": "https://yousefkoriem.github.io/Computer-Vision-Lab/",
+  DEPI_R3_ML_Task: "https://yousefkoriem.github.io/DEPI_R3_ML_Task/",
+  "CS251-Final-Project": "https://yousefkoriem.github.io/CS251-Final-Project/",
+  "Data-Structure-Header-Files":
+    "https://yousefkoriem.github.io/Data-Structure-Header-Files/",
+  "beyond-space": "https://yousefkoriem.github.io/beyond-space/",
+  "linux-beginners": "https://yousefkoriem.github.io/linux-beginners/",
 };
 
 const LANGUAGE_COLORS: Record<string, string> = {
