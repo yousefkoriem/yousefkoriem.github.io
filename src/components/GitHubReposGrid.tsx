@@ -22,27 +22,27 @@ const INITIAL_VISIBLE_COUNT = 6;
 
 const GITHUB_PAGES_URLS: Record<string, string> = {
   "Computer-Vision-Research":
-    "https://yousefkoriem.github.io/Computer-Vision-Research/",
+    "https://yousefkoriem.is-a.dev/Computer-Vision-Research/",
   "Machine-Learning-Project":
-    "https://yousefkoriem.github.io/Machine-Learning-Project/",
+    "https://yousefkoriem.is-a.dev/Machine-Learning-Project/",
   "AI4I-Predictive-Maintenance":
-    "https://yousefkoriem.github.io/AI4I-Predictive-Maintenance/",
-  "IEEE-AI-Chatbot": "https://yousefkoriem.github.io/IEEE-AI-Chatbot/",
-  ZeroDebris: "https://yousefkoriem.github.io/ZeroDebris/",
+    "https://yousefkoriem.is-a.dev/AI4I-Predictive-Maintenance/",
+  "IEEE-AI-Chatbot": "https://yousefkoriem.is-a.dev/IEEE-AI-Chatbot/",
+  ZeroDebris: "https://yousefkoriem.is-a.dev/ZeroDebris/",
   "Genetic-Algorithm-Projects":
-    "https://yousefkoriem.github.io/Genetic-Algorithm-Projects/",
+    "https://yousefkoriem.is-a.dev/Genetic-Algorithm-Projects/",
   "Image-Processing-Project":
-    "https://yousefkoriem.github.io/Image-Processing-Project/",
-  "NN-Project1": "https://yousefkoriem.github.io/NN-Project1/",
-  "NN-Project2": "https://yousefkoriem.github.io/NN-Project2/",
-  "NN-Project3": "https://yousefkoriem.github.io/NN-Project3/",
-  "Computer-Vision-Lab": "https://yousefkoriem.github.io/Computer-Vision-Lab/",
-  DEPI_R3_ML_Task: "https://yousefkoriem.github.io/DEPI_R3_ML_Task/",
-  "CS251-Final-Project": "https://yousefkoriem.github.io/CS251-Final-Project/",
+    "https://yousefkoriem.is-a.dev/Image-Processing-Project/",
+  "NN-Project1": "https://yousefkoriem.is-a.dev/NN-Project1/",
+  "NN-Project2": "https://yousefkoriem.is-a.dev/NN-Project2/",
+  "NN-Project3": "https://yousefkoriem.is-a.dev/NN-Project3/",
+  "Computer-Vision-Lab": "https://yousefkoriem.is-a.dev/Computer-Vision-Lab/",
+  DEPI_R3_ML_Task: "https://yousefkoriem.is-a.dev/DEPI_R3_ML_Task/",
+  "CS251-Final-Project": "https://yousefkoriem.is-a.dev/CS251-Final-Project/",
   "Data-Structure-Header-Files":
-    "https://yousefkoriem.github.io/Data-Structure-Header-Files/",
-  "beyond-space": "https://yousefkoriem.github.io/beyond-space/",
-  "linux-beginners": "https://yousefkoriem.github.io/linux-beginners/",
+    "https://yousefkoriem.is-a.dev/Data-Structure-Header-Files/",
+  "beyond-space": "https://yousefkoriem.is-a.dev/beyond-space/",
+  "linux-beginners": "https://yousefkoriem.is-a.dev/linux-beginners/",
 };
 
 const LANGUAGE_COLORS: Record<string, string> = {
@@ -178,7 +178,8 @@ export function GitHubReposGrid({ repos }: GitHubReposGridProps) {
           const updatedLabel = formatMonthYear(repo.pushedAt);
           const pagesUrl =
             GITHUB_PAGES_URLS[repo.name] ??
-            (repo.homepage?.includes("yousefkoriem.github.io/")
+            (repo.homepage?.includes("yousefkoriem.is-a.dev/") ||
+            repo.homepage?.includes("yousefkoriem.github.io/")
               ? repo.homepage
               : undefined);
           const cardHref = pagesUrl ?? repo.htmlUrl;

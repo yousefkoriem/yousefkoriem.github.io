@@ -2,14 +2,14 @@
 
 Personal portfolio website for **Yousef Koriem** (Machine Learning Engineer), built with **Next.js**, **React**, **TypeScript**, and **Tailwind CSS v4**, and automatically deployed to **GitHub Pages** via **GitHub Actions**.
 
-Live site: [https://yousefkoriem.github.io](https://yousefkoriem.github.io)
+Live site: [https://yousefkoriem.is-a.dev](https://yousefkoriem.is-a.dev)
 
 ## Project Structure
 
 - `src/data/portfolio.ts` — Centralized profile, education, services, projects, skills, and contact data
 - `src/components/` — Modular responsive React components:
   - `Navbar.tsx` — Sticky header with active section tracking and mobile drawer
-  - `Hero.tsx` — Hero intro, calls to action, social links, and Blue Fox emblem card
+  - `Hero.tsx` — Hero intro, calls to action, social links, and GitHub profile avatar card
   - `EducationSection.tsx` — Academic background (DEPI & FCAI)
   - `ServicesSection.tsx` — Machine learning and data analysis services
   - `ProjectsSection.tsx` & `GitHubReposGrid.tsx` — Filterable featured projects plus public repositories synced automatically from `@yousefkoriem` on GitHub

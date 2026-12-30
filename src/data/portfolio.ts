@@ -56,7 +56,7 @@ export const SITE_META = {
   blogUrl: "https://yousef-koriem.blogspot.com/",
   avatar: "https://avatars.githubusercontent.com/u/38859350?v=4",
   logo: "https://avatars.githubusercontent.com/u/38859350?v=4",
-  siteUrl: "https://yousefkoriem.github.io",
+  siteUrl: "https://yousefkoriem.is-a.dev",
 } as const;
 
 export const NAV_LINKS: NavLink[] = [
@@ -161,7 +161,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Test metrics and Pareto frontier comparing RetinaNet, YOLO11s, and RT-DETR-L",
     href: "https://computer-vision-research-g3-wed.streamlit.app/",
     ctaLabel: "Open Dashboard",
-    pagesUrl: "https://yousefkoriem.github.io/Computer-Vision-Research/",
+    pagesUrl: "https://yousefkoriem.is-a.dev/Computer-Vision-Research/",
   },
   {
     id: "paysim-fraud-detection",
@@ -174,7 +174,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Model metrics comparison across PaySim fraud detection experiments",
     href: "https://machine-learning-project-cs-t1.streamlit.app/",
     ctaLabel: "Open Live App",
-    pagesUrl: "https://yousefkoriem.github.io/Machine-Learning-Project/",
+    pagesUrl: "https://yousefkoriem.is-a.dev/Machine-Learning-Project/",
   },
   {
     id: "ai4i-predictive-maintenance",
@@ -187,7 +187,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "AI4I 2020 predictive maintenance held-out test evaluation curves",
     href: "https://github.com/yousefkoriem/AI4I-Predictive-Maintenance",
     ctaLabel: "View Project",
-    pagesUrl: "https://yousefkoriem.github.io/AI4I-Predictive-Maintenance/",
+    pagesUrl: "https://yousefkoriem.is-a.dev/AI4I-Predictive-Maintenance/",
   },
   {
     id: "ieee-ai-chatbot",
@@ -200,7 +200,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Screenshot of the IEEE Beni Suef AI Chatbot interface",
     href: "https://github.com/yousefkoriem/IEEE-AI-Chatbot",
     ctaLabel: "View Repository",
-    pagesUrl: "https://yousefkoriem.github.io/IEEE-AI-Chatbot/",
+    pagesUrl: "https://yousefkoriem.is-a.dev/IEEE-AI-Chatbot/",
   },
   {
     id: "zero-debris",
@@ -213,7 +213,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Orbital trajectory analysis graph for Egypt Observer-1 ZeroDebris",
     href: "https://github.com/yousefkoriem/ZeroDebris",
     ctaLabel: "View Project",
-    pagesUrl: "https://yousefkoriem.github.io/ZeroDebris/",
+    pagesUrl: "https://yousefkoriem.is-a.dev/ZeroDebris/",
   },
   {
     id: "cruise-ship-classifier",
@@ -226,7 +226,7 @@ export const PROJECT_ITEMS: ProjectItem[] = [
     imageAlt: "Confusion matrix showing classification performance for the cruise ship dataset",
     href: "https://www.kaggle.com/code/yousefkoriem/depi-r3-lm-task/",
     ctaLabel: "View Notebook",
-    pagesUrl: "https://yousefkoriem.github.io/DEPI_R3_ML_Task/",
+    pagesUrl: "https://yousefkoriem.is-a.dev/DEPI_R3_ML_Task/",
   },
 ];
 
